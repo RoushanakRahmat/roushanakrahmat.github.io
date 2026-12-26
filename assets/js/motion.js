@@ -1,14 +1,13 @@
 /* ==========================================================================
-   Luxury Motion Choreography — Lenis + GSAP 3 + ScrollTrigger
-   Smooth inertial scrolling, scroll progress ribbon, staggered reveals,
-   magnetic buttons, and subtle 3D perspective card tilt.
+   Cinematic Motion Choreography — Lenis + GSAP 3 + ScrollTrigger
+   Smooth inertial scrolling, scroll-scrubbed parallax, spotlight sheen,
+   magnetic buttons, 3D card tilt, and animated headline metrics.
    ========================================================================== */
 
 (() => {
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const progressBar = document.getElementById('scroll-progress');
 
-  // 1. Scroll progress bar (always works even without GSAP)
   function updateProgress() {
     if (!progressBar) return;
     const h = document.documentElement;
@@ -22,20 +21,18 @@
 
   if (reducedMotion) return;
 
-  // 2. Lenis smooth inertial scrolling (safe optional enhancement)
+  // 1. Lenis smooth inertial scrolling
   let lenis = null;
   if (typeof window.Lenis !== 'undefined') {
     lenis = new window.Lenis({
-      duration: 1.05,
+      duration: 1.1,
       easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
       smoothWheel: true
     });
 
     if (typeof window.gsap !== 'undefined' && typeof window.ScrollTrigger !== 'undefined') {
       lenis.on('scroll', window.ScrollTrigger.update);
-      window.gsap.ticker.add((time) => {
-        lenis.raf(time * 1000);
-      });
+      window.gsap.ticker.add((time) => lenis.raf(time * 1000));
       window.gsap.ticker.lagSmoothing(0);
     } else {
       const raf = (time) => {
@@ -45,7 +42,6 @@
       requestAnimationFrame(raf);
     }
 
-    // Make anchor links work smoothly with Lenis
     document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
       anchor.addEventListener('click', (e) => {
         const href = anchor.getAttribute('href');
@@ -59,12 +55,12 @@
     });
   }
 
-  // 3. Magnetic hover effect on primary luxury buttons
+  // 2. Magnetic hover effect on primary CTA buttons
   document.querySelectorAll('.magnetic').forEach((btn) => {
     btn.addEventListener('pointermove', (e) => {
       const rect = btn.getBoundingClientRect();
-      const x = (e.clientX - rect.left - rect.width / 2) * 0.22;
-      const y = (e.clientY - rect.top - rect.height / 2) * 0.22;
+      const x = (e.clientX - rect.left - rect.width / 2) * 0.24;
+      const y = (e.clientY - rect.top - rect.height / 2) * 0.24;
       btn.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0)`;
     });
     btn.addEventListener('pointerleave', () => {
@@ -72,7 +68,7 @@
     });
   });
 
-  // 4. Subtle 3D tilt on focus/collab cards (desktop pointer devices)
+  // 3. 3D Perspective Tilt + Blue Specular Spotlight Sheen on Cards
   if (window.matchMedia('(pointer: fine)').matches) {
     const bindTilt = () => {
       document.querySelectorAll('.tilt-card').forEach((card) => {
@@ -80,9 +76,11 @@
         card.dataset.tiltBound = '1';
         card.addEventListener('pointermove', (e) => {
           const r = card.getBoundingClientRect();
-          const px = (e.clientX - r.left) / r.width - 0.5;
-          const py = (e.clientY - r.top) / r.height - 0.5;
-          card.style.transform = `perspective(900px) rotateX(${(-py * 5).toFixed(2)}deg) rotateY(${(px * 6).toFixed(2)}deg) translateY(-4px)`;
+          const px = (e.clientX - r.left) / r.width;
+          const py = (e.clientY - r.top) / r.height;
+          card.style.setProperty('--mx', `${(px * 100).toFixed(1)}%`);
+          card.style.setProperty('--my', `${(py * 100).toFixed(1)}%`);
+          card.style.transform = `perspective(950px) rotateX(${(-(py - 0.5) * 5.5).toFixed(2)}deg) rotateY(${((px - 0.5) * 6.5).toFixed(2)}deg) translateY(-4px)`;
         });
         card.addEventListener('pointerleave', () => {
           card.style.transform = '';
@@ -93,43 +91,58 @@
     window.addEventListener('portfolio:rendered', bindTilt);
   }
 
-  // 5. GSAP 3 + ScrollTrigger staggered editorial reveals
+  // 4. GSAP 3 + ScrollTrigger Cinematic Choreography
   if (typeof window.gsap !== 'undefined') {
     const gsap = window.gsap;
     if (typeof window.ScrollTrigger !== 'undefined') {
       gsap.registerPlugin(window.ScrollTrigger);
     }
 
-    // Immediate silky Hero entrance
+    // Silky Hero entrance
     gsap.from('.hero-anim', {
-      y: 26,
+      y: 28,
       opacity: 0,
-      duration: 0.85,
+      duration: 0.9,
       stagger: 0.08,
       ease: 'power3.out',
       clearProps: 'transform,opacity'
     });
 
     gsap.from('.hero-stage-anim', {
-      y: 30,
-      scale: 0.97,
+      y: 34,
+      scale: 0.96,
       opacity: 0,
-      duration: 0.95,
-      delay: 0.16,
+      duration: 1.0,
+      delay: 0.14,
       ease: 'power3.out',
       clearProps: 'transform,opacity'
     });
 
-    // Scroll-triggered section reveals (safe & reliable)
     if (typeof window.ScrollTrigger !== 'undefined') {
+      // Subtle movie-like vertical parallax on Hero Carousel during scroll
+      const heroCarousel = document.getElementById('hero-carousel');
+      if (heroCarousel && window.innerWidth > 980) {
+        gsap.to(heroCarousel, {
+          y: -26,
+          ease: 'none',
+          scrollTrigger: {
+            trigger: '.hero',
+            start: 'top top',
+            end: 'bottom top',
+            scrub: 0.8
+          }
+        });
+      }
+
+      // Staggered editorial section reveals
       document.querySelectorAll('.gsap-section').forEach((sec) => {
         const targets = sec.querySelectorAll('.gsap-stagger');
         if (!targets.length) return;
         gsap.from(targets, {
-          y: 28,
+          y: 30,
           opacity: 0,
-          duration: 0.72,
-          stagger: 0.07,
+          duration: 0.78,
+          stagger: 0.075,
           ease: 'power3.out',
           clearProps: 'transform,opacity',
           scrollTrigger: {

@@ -32,13 +32,6 @@ window.PORTFOLIO_DATA = {
       caption: "Presenting 'AI and the Future of Personalized Medicine' on the Data Science Festival stage."
     },
     {
-      img: "assets/images/google-io-connect.jpg",
-      position: "center 38%",
-      contain: false,
-      title: "Google I/O Connect · #BuildWithGemini",
-      caption: "Connecting with builders and sharing Agentic AI insights across the global Google AI community."
-    },
-    {
       img: "assets/images/oslo-room.jpg",
       position: "center 30%",
       contain: false,
@@ -46,11 +39,18 @@ window.PORTFOLIO_DATA = {
       caption: "With engineers in Oslo after speaking on 'Building Intelligent AI Agents with Google's AI Platform'."
     },
     {
-      img: "assets/images/london-skyline.jpg",
-      position: "center 34%",
+      img: "assets/images/novi-gala.jpg",
+      position: "center 30%",
       contain: false,
-      title: "London, UK",
-      caption: "Partnering with C-level leaders across London's banking, energy, and healthcare sectors."
+      title: "The Novi Awards Gala · London",
+      caption: "Celebrating Engineering Excellence & Women in Tech leadership in London."
+    },
+    {
+      img: "assets/images/standrews-parents.jpg",
+      position: "center 32%",
+      contain: false,
+      title: "First Role After PhD · University of St Andrews",
+      caption: "Outside my School of Computer Science office (Dr Roushanak Rahmat), celebrated with my parents."
     }
   ],
 
@@ -441,11 +441,18 @@ window.PORTFOLIO_DATA = {
       alt: "Dr Roushanak Rahmat in her doctoral gown celebrating PhD graduation with her parents"
     },
     {
-      img: "assets/images/standrews-parents.jpg",
+      img: "assets/images/london-skyline.jpg",
       position: "center 32%",
-      title: "First Role After PhD · Univ. of St Andrews",
-      tag: "School of CS · With Parents",
-      alt: "Dr Roushanak Rahmat with her parents outside her School of Computer Science office at the University of St Andrews"
+      title: "Women in Tech · Salesforce Tower",
+      tag: "London Event",
+      alt: "Dr Roushanak Rahmat at a Women in Tech event at Salesforce Tower overlooking London"
+    },
+    {
+      img: "assets/images/google-io-connect.jpg",
+      position: "center 34%",
+      title: "Google I/O Connect · #BuildWithGemini",
+      tag: "Google AI Community",
+      alt: "Dr Roushanak Rahmat holding BuildWithGemini at Google I/O Connect"
     },
     {
       img: "assets/images/oslo-banner.jpg",
@@ -453,13 +460,6 @@ window.PORTFOLIO_DATA = {
       title: "Data Saturday Oslo 2025",
       tag: "Speaker Spotlight",
       alt: "Official Data Saturday Oslo 2025 speaker banner for Dr Roushanak Rahmat"
-    },
-    {
-      img: "assets/images/novi-gala.jpg",
-      position: "center 30%",
-      title: "The Novi Awards Gala",
-      tag: "Women in Tech",
-      alt: "Dr Roushanak Rahmat at The Novi Awards"
     },
     {
       img: "assets/images/novi-table.jpg",

@@ -41,9 +41,9 @@
     attention: {
       tag: '2026 · FDE & Enterprise Agentic AI',
       title: 'Scaled Dot-Product Attention & Agent Routing',
-      formula: 'Attention(Q, K, V) = softmax( (Q · Kᵀ) / (τ · √dₖ) ) · V',
+      formula: 'Attention(Q, K, V) = softmax( QKᵀ / √dₖ ) · V',
       explain:
-        'At the heart of every Transformer and multi-agent harness: a query vector aligns with candidate tools or memory keys. Lower temperature τ sharpens deterministic tool routing; higher τ broadens exploration across enterprise agents.'
+        'Canonical Transformer attention (Vaswani et al.) paired with temperature-scaled softmax routing (z / τ). Lower τ sharpens deterministic tool selection; higher τ widens exploration across enterprise agents.'
     },
     levelset: {
       tag: 'PhD & Springer MIUA · Medical Vision',
@@ -62,7 +62,7 @@
     radon: {
       tag: '3 US Patent Applications (2024) · CBCT Reconstruction',
       title: 'Radon Transform & Attenuation Modelling',
-      formula: 'I(θ, t) = I₀ · exp( −∫ μ(x, y) ds )   ⇒   Rf(θ, t)',
+      formula: '−ln( I / I₀ ) = ∫ μ(x, y) ds = Rf(θ, t)',
       explain:
         'Cone-Beam CT measures projection attenuation along rays at angle θ. Deep learning scatter correction and Radon inversion enable sharper 3D reconstruction for adaptive radiotherapy.'
     }
@@ -196,7 +196,7 @@
   /* ---------- Drawing Helpers ---------- */
   function drawGrid(w, h) {
     ctx.clearRect(0, 0, w, h);
-    ctx.fillStyle = '#fbf9f5';
+    ctx.fillStyle = '#f6f9ff';
     ctx.fillRect(0, 0, w, h);
     ctx.strokeStyle = 'rgba(27, 77, 255, 0.06)';
     ctx.lineWidth = 1;
@@ -242,7 +242,7 @@
       ctx.beginPath();
       ctx.moveTo(qx + 58, qy);
       ctx.bezierCurveTo(qx + (kx - qx) * 0.45, qy, kx - (kx - qx) * 0.45, ky, kx - 62, ky);
-      ctx.strokeStyle = wt > 0.28 ? `rgba(27, 77, 255, ${0.28 + wt * 0.9})` : `rgba(217, 78, 52, ${0.14 + wt * 0.8})`;
+      ctx.strokeStyle = wt > 0.28 ? `rgba(29, 78, 216, ${0.3 + wt * 0.85})` : `rgba(14, 165, 233, ${0.18 + wt * 0.75})`;
       ctx.lineWidth = 1.5 + wt * 11;
       ctx.stroke();
 
@@ -253,7 +253,7 @@
       const cx2 = kx - (kx - qx) * 0.45;
       const px = inv ** 3 * (qx + 58) + 3 * inv ** 2 * p * cx1 + 3 * inv * p ** 2 * cx2 + p ** 3 * (kx - 62);
       const py = inv ** 3 * qy + 3 * inv ** 2 * p * qy + 3 * inv * p ** 2 * ky + p ** 3 * ky;
-      ctx.fillStyle = wt > 0.28 ? '#1b4dff' : '#d94e34';
+      ctx.fillStyle = wt > 0.28 ? '#1d4ed8' : '#0ea5e9';
       ctx.beginPath();
       ctx.arc(px, py, 2.5 + wt * 4, 0, Math.PI * 2);
       ctx.fill();

@@ -17,7 +17,7 @@
   <meta property="og:url" content="https://roushanakrahmat.github.io/" />
   <meta property="og:image" content="https://roushanakrahmat.github.io/assets/images/stage-gemma.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="theme-color" content="#FBF9F5" />
+  <meta name="theme-color" content="#F4F8FF" />
 
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -26,9 +26,10 @@
     href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="assets/css/styles.css?v=5" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=8" />
 </head>
 <body>
+  <canvas id="world-3d-canvas" aria-hidden="true"></canvas>
   <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
   <!-- =====================================================================
        Sticky Navigation
@@ -85,7 +86,6 @@
          Hero — 3D Ambient Sculpture + Unified Name + Multi-Photo Carousel
          =================================================================== -->
     <section class="hero">
-      <canvas id="hero-3d-canvas" aria-hidden="true"></canvas>
       <div class="container">
         <div class="hero-grid">
           <div>
@@ -321,7 +321,7 @@
             <div class="lab-info">
               <span id="lab-eq-tag" class="lab-eq-tag">2026 · FDE &amp; Enterprise Agentic AI</span>
               <h3 id="lab-eq-title">Scaled Dot-Product Attention &amp; Agent Routing</h3>
-              <div id="lab-eq-formula" class="lab-formula-box">Attention(Q, K, V) = softmax( (Q · Kᵀ) / (τ · √dₖ) ) · V</div>
+              <div id="lab-eq-formula" class="lab-formula-box">Attention(Q, K, V) = softmax( QKᵀ / √dₖ ) · V</div>
               <p id="lab-eq-explain" class="lab-explain"></p>
               <div id="lab-controls" class="lab-controls"></div>
             </div>
@@ -784,10 +784,10 @@
   <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-  <script defer src="assets/js/data.js?v=7"></script>
-  <script defer src="assets/js/app.js?v=7"></script>
-  <script defer src="assets/js/physics-lab.js?v=7"></script>
-  <script defer src="assets/js/motion.js?v=7"></script>
-  <script type="module" src="assets/js/scene3d.js?v=7"></script>
+  <script defer src="assets/js/data.js?v=8"></script>
+  <script defer src="assets/js/app.js?v=8"></script>
+  <script defer src="assets/js/physics-lab.js?v=8"></script>
+  <script defer src="assets/js/motion.js?v=8"></script>
+  <script type="module" src="assets/js/scene3d.js?v=8"></script>
 </body>
 </html>
