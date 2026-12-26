@@ -46,11 +46,11 @@ window.PORTFOLIO_DATA = {
       caption: "Celebrating Engineering Excellence & Women in Tech leadership in London."
     },
     {
-      img: "assets/images/standrews-parents.jpg",
-      position: "center 32%",
+      img: "assets/images/phd-graduation-parents.jpg",
+      position: "center 22%",
       contain: false,
-      title: "First Role After PhD · University of St Andrews",
-      caption: "Outside my School of Computer Science office (Dr Roushanak Rahmat), celebrated with my parents."
+      title: "PhD Graduation Day",
+      caption: "Celebrating my PhD in Artificial Intelligence with my parents."
     }
   ],
 
@@ -434,11 +434,11 @@ window.PORTFOLIO_DATA = {
 
   moments: [
     {
-      img: "assets/images/phd-graduation-parents.jpg",
-      position: "center 22%",
-      title: "PhD Graduation Day",
-      tag: "Milestone · With Parents",
-      alt: "Dr Roushanak Rahmat in her doctoral gown celebrating PhD graduation with her parents"
+      img: "assets/images/standrews-parents.jpg",
+      position: "center 32%",
+      title: "First Role After PhD · Univ. of St Andrews",
+      tag: "With Parents",
+      alt: "Outside my School of Computer Science office with my parents"
     },
     {
       img: "assets/images/london-skyline.jpg",
