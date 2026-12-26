@@ -611,7 +611,7 @@
       .map(
         (m, idx) => `
       <figure class="moment-card ${m.contain ? 'moment-card--contain' : ''}" data-moment-idx="${idx}" role="button" tabindex="0" aria-label="View photo: ${m.title}">
-        <img src="${m.img}" alt="${m.alt}" loading="lazy" />
+        <img src="${m.img}" alt="${m.alt}" loading="lazy" style="${m.position ? `object-position:${m.position};` : ''}" />
         <figcaption class="moment-cap">
           <strong>${m.title}</strong>
           <span>${m.tag}</span>

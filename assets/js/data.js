@@ -18,40 +18,39 @@ window.PORTFOLIO_DATA = {
       caption: "Speaking on open models & Google Cloud GenAI as a Google Developer Expert (AI & Cloud)."
     },
     {
-      img: "assets/images/novi-gala.jpg",
-      position: "center 32%",
+      img: "assets/images/turing-bombe.jpg",
+      position: "center 24%",
       contain: false,
-      title: "The Novi Awards Gala",
-      caption: "Celebrating Engineering Excellence & Women in Tech leadership in London."
+      title: "The Turing Bombe · Bletchley Park",
+      caption: "Honouring the foundations of modern computing at Bletchley Park as a Google Developer Group speaker."
     },
     {
-      img: "assets/images/hero-meadow.jpg",
-      position: "74% center",
+      img: "assets/images/dsf-stage.jpg",
+      position: "center 35%",
       contain: false,
-      title: "London Countryside",
-      caption: "Stepping outside architecture diagrams — recharging in the sunlit English outdoors."
+      title: "Data Science Festival · Keynote Stage",
+      caption: "Presenting 'AI and the Future of Personalized Medicine' on the Data Science Festival stage."
     },
     {
-      img: "assets/images/gde-paris.jpg",
-      position: "center center",
-      contain: true,
-      bg: "#1b2d4b",
-      title: "Google Developer Expert (AI) · Paris",
-      caption: "Recognised by Google for global developer leadership and impactful AI community contributions."
+      img: "assets/images/google-io-connect.jpg",
+      position: "center 38%",
+      contain: false,
+      title: "Google I/O Connect · #BuildWithGemini",
+      caption: "Connecting with builders and sharing Agentic AI insights across the global Google AI community."
     },
     {
-      img: "assets/images/spot-robot.jpg",
+      img: "assets/images/oslo-room.jpg",
       position: "center 30%",
       contain: false,
-      title: "Robotics & Embodied AI",
-      caption: "Exploring autonomous physical AI alongside a Boston Dynamics Spot robot."
+      title: "Data Saturday Oslo 2025",
+      caption: "With engineers in Oslo after speaking on 'Building Intelligent AI Agents with Google's AI Platform'."
     },
     {
-      img: "assets/images/egypt-giza.jpg",
-      position: "center 26%",
+      img: "assets/images/london-skyline.jpg",
+      position: "center 34%",
       contain: false,
-      title: "Pyramids of Giza, Egypt",
-      caption: "Global curiosity — exploring history, architecture, and perspectives beyond tech."
+      title: "London, UK",
+      caption: "Partnering with C-level leaders across London's banking, energy, and healthcare sectors."
     }
   ],
 
@@ -187,8 +186,8 @@ window.PORTFOLIO_DATA = {
     },
     {
       event: "Data Saturday Oslo · Aug 2025",
-      title: "Designing Production-Ready Multi-Agent Systems with ADK & Google Cloud",
-      summary: "Architectural breakdown of sequential, parallel, hierarchical, and circular agent coordination patterns — balancing latency, reliability, and enterprise governance.",
+      title: "Building Intelligent AI Agents with Google's AI Platform",
+      summary: "Architectural walkthrough of production-ready multi-agent systems with ADK & Google Cloud — covering sequential, parallel, and hierarchical patterns, latency, and enterprise governance.",
       url: "https://sessionize.com/roushanak-rahmat"
     },
     {
@@ -198,9 +197,9 @@ window.PORTFOLIO_DATA = {
       url: "https://www.youtube.com/watch?v=ww5fgnBYy-k"
     },
     {
-      event: "Data Science Festival & Women Techmakers",
-      title: "From Applied AI Research to Regulated Enterprise GenAI Transformation",
-      summary: "Practical lessons leading C-level AI strategy and forward-deployed engineering across banking, energy, and healthcare.",
+      event: "Data Science Festival · London",
+      title: "AI and the Future of Personalized Medicine",
+      summary: "Sharing how deep learning, multi-modal clinical imaging, and applied AI move from academic breakthroughs into real-world healthcare impact.",
       url: "https://www.linkedin.com/in/roushanakrahmat/"
     }
   ],
@@ -435,10 +434,39 @@ window.PORTFOLIO_DATA = {
 
   moments: [
     {
+      img: "assets/images/phd-graduation-parents.jpg",
+      position: "center 22%",
+      title: "PhD Graduation Day",
+      tag: "Milestone · With Parents",
+      alt: "Dr Roushanak Rahmat in her doctoral gown celebrating PhD graduation with her parents"
+    },
+    {
+      img: "assets/images/standrews-parents.jpg",
+      position: "center 32%",
+      title: "First Role After PhD · Univ. of St Andrews",
+      tag: "School of CS · With Parents",
+      alt: "Dr Roushanak Rahmat with her parents outside her School of Computer Science office at the University of St Andrews"
+    },
+    {
+      img: "assets/images/oslo-banner.jpg",
+      position: "center center",
+      title: "Data Saturday Oslo 2025",
+      tag: "Speaker Spotlight",
+      alt: "Official Data Saturday Oslo 2025 speaker banner for Dr Roushanak Rahmat"
+    },
+    {
       img: "assets/images/novi-gala.jpg",
+      position: "center 30%",
       title: "The Novi Awards Gala",
       tag: "Women in Tech",
       alt: "Dr Roushanak Rahmat at The Novi Awards"
+    },
+    {
+      img: "assets/images/novi-table.jpg",
+      position: "center 30%",
+      title: "Celebrating Engineering Excellence",
+      tag: "The Novi Awards",
+      alt: "Dr Roushanak Rahmat with fellow leaders at The Novi Awards"
     },
     {
       img: "assets/images/gde-paris.jpg",
@@ -449,27 +477,24 @@ window.PORTFOLIO_DATA = {
     },
     {
       img: "assets/images/spot-robot.jpg",
+      position: "center 30%",
       title: "Boston Dynamics Spot",
       tag: "Robotics & AI",
       alt: "Dr Roushanak Rahmat with a Boston Dynamics Spot robot"
     },
     {
-      img: "assets/images/egypt-giza.jpg",
-      title: "Pyramids of Giza",
-      tag: "Travel & Curiosity",
-      alt: "Dr Roushanak Rahmat at the Pyramids of Giza"
+      img: "assets/images/io-android-fun.jpg",
+      position: "center 30%",
+      title: "Google I/O Connect",
+      tag: "Android Toast Fun",
+      alt: "Dr Roushanak Rahmat smiling at Google I/O Connect with an Android-stamped sandwich"
     },
     {
-      img: "assets/images/gde-imax-fun.jpg",
-      title: "Google Cloud Labs @ BFI IMAX",
-      tag: "GDE Workshop",
-      alt: "Google Cloud Labs GDE Workshop keepsake illustration"
-    },
-    {
-      img: "assets/images/novi-table.jpg",
-      title: "Engineering Excellence Table",
-      tag: "The Novi Awards",
-      alt: "Dr Roushanak Rahmat with fellow leaders at The Novi Awards"
+      img: "assets/images/hero-meadow.jpg",
+      position: "74% center",
+      title: "London Countryside",
+      tag: "Beyond the Slides",
+      alt: "Dr Roushanak Rahmat outdoors in the sunlit English countryside"
     }
   ],
 
