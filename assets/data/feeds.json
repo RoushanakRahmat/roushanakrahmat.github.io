@@ -1,0 +1,115 @@
+{
+  "updatedAt": "2026-12-26T08:31:10Z",
+  "youtube": [
+    {
+      "id": "DdcSO1m9h3s",
+      "title": "Agent Harness",
+      "date": "Dec 2026",
+      "tag": "YouTube · Latest",
+      "url": "https://www.youtube.com/shorts/DdcSO1m9h3s"
+    },
+    {
+      "id": "WAnMpxZcBN4",
+      "title": "What Is an Agent Harness? LLM vs AI Agent vs Harness",
+      "date": "Dec 2026",
+      "tag": "YouTube",
+      "url": "https://www.youtube.com/watch?v=WAnMpxZcBN4"
+    },
+    {
+      "id": "z_7T0sdjqxY",
+      "title": "Your AI Isn't Responsible Until You Engineer It",
+      "date": "Dec 2026",
+      "tag": "YouTube",
+      "url": "https://www.youtube.com/shorts/z_7T0sdjqxY"
+    },
+    {
+      "id": "ww5fgnBYy-k",
+      "title": "Responsible AI Engineering: How to Build Trustworthy AI Systems",
+      "date": "Dec 2026",
+      "tag": "YouTube",
+      "url": "https://www.youtube.com/watch?v=ww5fgnBYy-k"
+    },
+    {
+      "id": "P0h4gN8Iwjc",
+      "title": "Gemini Notebook: Turn Your Documents into AI-Powered Insights 🚀",
+      "date": "Dec 2026",
+      "tag": "YouTube",
+      "url": "https://www.youtube.com/shorts/P0h4gN8Iwjc"
+    },
+    {
+      "id": "9CRvj-AkZek",
+      "title": "Google NotebookLM Tutorial: Turn Your Documents into AI-Powered Insights",
+      "date": "Dec 2026",
+      "tag": "YouTube",
+      "url": "https://www.youtube.com/watch?v=9CRvj-AkZek"
+    }
+  ],
+  "medium": [
+    {
+      "title": "Building a Better AI: How to Turn Ethics Principles into Engineered Production Systems",
+      "pub": "Google Cloud · Medium",
+      "date": "Dec 2026",
+      "tags": [
+        "Ai Ethics",
+        "Gemini",
+        "Responsible Ai"
+      ],
+      "url": "https://medium.com/google-cloud/building-a-better-ai-how-to-turn-ethics-principles-into-engineered-production-systems-0dbe2c7c5fc7"
+    },
+    {
+      "title": "Beyond Vibe Coding: 7 Engineering Practices with Google Antigravity and Gemini",
+      "pub": "Google Cloud · Medium",
+      "date": "Dec 2026",
+      "tags": [
+        "Ai Assisted Coding",
+        "Agentic Coding",
+        "Agentic Engineering"
+      ],
+      "url": "https://medium.com/google-cloud/beyond-vibe-coding-7-engineering-practices-with-google-antigravity-and-gemini-5ed55e093461"
+    },
+    {
+      "title": "Benchmarking AlloyDB ScaNN Against HNSW: A Practical Guide to Production Vector Search",
+      "pub": "Medium",
+      "date": "Dec 2026",
+      "tags": [
+        "Rags",
+        "Postgresql",
+        "Google Cloud Platform"
+      ],
+      "url": "https://medium.com/@roushanakrahmat/benchmarking-alloydb-scann-against-hnsw-a-practical-guide-to-production-vector-search-bc51eb372761"
+    },
+    {
+      "title": "From GPU to TPU Without Rewriting PyTorch: Fine-Tuning and Serving Hugging Face Models with…",
+      "pub": "Medium",
+      "date": "Nov 2026",
+      "tags": [
+        "Hugging Face",
+        "Torchtpu",
+        "Pytorch"
+      ],
+      "url": "https://medium.com/@roushanakrahmat/from-gpu-to-tpu-without-rewriting-pytorch-fine-tuning-and-serving-hugging-face-models-with-db3002222e89"
+    },
+    {
+      "title": "Beyond Single Prompts: Building a Consistent AI Influencer with BeautyPlus",
+      "pub": "Medium",
+      "date": "Nov 2026",
+      "tags": [
+        "Ai Influencers",
+        "Generative Ai Tools",
+        "Content Creation"
+      ],
+      "url": "https://medium.com/@roushanakrahmat/beyond-single-prompts-building-a-consistent-ai-influencer-with-beautyplus-d2d92d0767ae"
+    },
+    {
+      "title": "Gemini Enterprise in Practice: Complete Technical Implementation & Architecture Report",
+      "pub": "Medium",
+      "date": "Nov 2026",
+      "tags": [
+        "Generative Ai Tools",
+        "Google Cloud",
+        "Enterprise Ai"
+      ],
+      "url": "https://medium.com/@roushanakrahmat/gemini-enterprise-in-practice-complete-technical-implementation-architecture-report-aa60b8ba2e80"
+    }
+  ]
+}

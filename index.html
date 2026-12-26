@@ -1,513 +1,793 @@
 <!DOCTYPE html>
-<html class="no-js" lang="en">
-
+<html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Roushanak Rahmat</title>
-	<link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
-	<link rel="icon" href="favicon.ico" type="image/x-icon">
-    <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700,900" rel="stylesheet">
-    <link rel="stylesheet" href="libs/font-awesome/css/font-awesome.min.css">
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link href="css/styles.css" rel="stylesheet">
-    <style>
-        /* Custom styles for the new skills section layout */
-        .skills-container {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: space-between;
-        }
-        .skills-group {
-            width: 48%; /* Adjust based on desired layout */
-            margin-bottom: 20px;
-        }
-        .skills-group h3 {
-            font-size: 1.2em;
-            margin-bottom: 10px;
-            border-bottom: 1px solid #ccc;
-            padding-bottom: 5px;
-        }
-        .skills-group ul {
-            list-style: none;
-            padding-left: 0;
-            margin-left: 10px;
-            font-size: 0.95em;
-        }
-        .skills-group ul li {
-            position: relative;
-            padding-left: 15px;
-            margin-bottom: 3px;
-        }
-        .skills-group ul li:before {
-            content: "\f00c"; /* Font Awesome check icon */
-            font-family: FontAwesome;
-            position: absolute;
-            left: 0;
-            color: #1282a2; /* Highlight color */
-        }
-        @media screen and (max-width: 768px) {
-            .skills-group {
-                width: 100%;
-            }
-        }
-    </style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dr Roushanak Rahmat — Forward Deployed Engineer, Principal Enterprise AI Architect &amp; Solution Director</title>
+  <meta
+    name="description"
+    content="Dr Roushanak Rahmat — Forward Deployed Engineer (GenAI & Agentic AI), Principal Enterprise AI Architect & Solution Director with 16+ years advising C-level leaders across Banking, Energy & Healthcare. Google Developer Expert (AI & Cloud), Top 100 Women in Tech, HeyGen Ambassador, Women Techmakers Ambassador & UN Women UK Delegate."
+  />
+  <meta property="og:title" content="Dr Roushanak Rahmat — Forward Deployed Engineer &amp; Principal Enterprise AI Architect" />
+  <meta
+    property="og:description"
+    content="16+ years leading Enterprise Agentic AI, Google Cloud GenAI, C-level AI transformation, keynotes, and technical content across YouTube, Medium, LinkedIn & X."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://roushanakrahmat.github.io/" />
+  <meta property="og:image" content="https://roushanakrahmat.github.io/assets/images/stage-gemma.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#FBF9F5" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="assets/css/styles.css?v=5" />
 </head>
-
 <body>
-    <div id="mobile-menu-open" class="shadow-large">
-        <i class="fa fa-bars" aria-hidden="true"></i>
-    </div>
-    <header>
-        <div id="mobile-menu-close">
-            <span>Close</span> <i class="fa fa-times" aria-hidden="true"></i>
-        </div>
-        <ul id="menu" class="shadow">
-            <li>
-                <a href="#about">About</a>
-            </li>
-            <li>
-                <a href="#experience">Experience</a>
-            </li>
-            <li>
-                <a href="#education">Education</a>
-            </li>
-            <li>
-                <a href="#projects">Projects</a>
-            </li>
-            <li>
-                <a href="#skills">Skills</a>
-            </li>
-            <li>
-                <a href="#Publication">Publication</a>
-            </li>
-            <li>
-                <a href="#contact">Contact</a>
-            </li>
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+  <!-- =====================================================================
+       Sticky Navigation
+       ===================================================================== -->
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">RR</span>
+        Dr Roushanak Rahmat
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#focus">Focus</a></li>
+          <li><a href="#ai-math-lab">AI Lab</a></li>
+          <li><a href="#media">Watch &amp; Read</a></li>
+          <li><a href="#collaborate">Collaborate</a></li>
+          <li><a href="#experience">Journey</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#publications">Research &amp; IP</a></li>
         </ul>
-    </header>
-    <div id="lead">
-        <div id="lead-content">
-            <h1>Dr Roushanak Rahmat</h1>
-            <h2>Principal AI Architect & Strategist</h2>
-            <h3>Google Developer Expert (AI & Cloud)</h3>
-            <a href="2p_CV_2025_U.pdf" class="btn-rounded-white" target="_blank">Download Resume</a>
-        </div>
-        <div id="lead-overlay"></div>
+      </nav>
 
-        <div id="lead-down">
-            <span>
-                <i class="fa fa-chevron-down" aria-hidden="true"></i>
-            </span>
-        </div>
-        </div>
-    <div id="about">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-4">
-                    <h2 class="heading">About Me</h2>
-                </div>
-                <div class="col-md-8">
-                    <p>
-                        Roushanak is a PhD-qualified Principal AI Leader and Google Developer Expert (GDE) with 10+ years of deep expertise in developing, architecting, and deploying enterprise-scale Generative AI, Agentic AI, and Deep Learning solutions across finance, energy, and healthcare sectors.
-                    </p>
-                    <br>
-                    <p>
-                        She has proven success in shaping AI strategy and transformation roadmaps for C-suite executives, resulting in measurable improvements in efficiency and profitability. Recognized as a Top 100 Woman in Tech and a US Patent inventor, she drives responsible innovation, technical excellence, and talent mentorship within high-performing global teams.
-                    </p>
-                    <br>
-                    <p>
-                        She is an active Google Developer Expert (AI & Cloud) and Google Women Techmakers Ambassador. She regularly speaks at Google developer groups, AI summits, and tech meetups, and shares her knowledge through a published technical blog, Youtube, and open-source contributions on Github.
-                    </p>
-                </div>
+      <a href="#collaborate" class="nav-cta magnetic">Work With Me</a>
 
-                <div class="col-sm-5 social">
-                    <ul>
-                        <li><a href="https://github.com/RoushanakRahmat" target="_blank"><i class="fa fa-github" aria-hidden="true"></i></a></li>
-                        <li><a href="https://www.linkedin.com/in/roushanakrahmat/" target="_blank"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
-                        <li><a href="https://medium.com/@roushanakrahmat" target="_blank"><i class="fa fa-medium" aria-hidden="true"></i></a></li>
-                        <li><a href="https://www.instagram.com/roushanakrahmat/" target="_blank"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
-                        <li><a href="https://twitter.com/RoushanakRahmat" target="_blank"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
-                        <li><a href="https://youtube.com/@RoushanakRahmat" target="_blank"><i class="fa fa-youtube" aria-hidden="true"></i></a></li>
-                        <li><a href="https://scholar.google.com/citations?hl=en&user=Y0uSLPIAAAAJ&view_op=list_works" target="_blank"><i class="fa fa-google-plus" aria-hidden="true"></i></a></li>
-                        <li><a href="https://www.researchgate.net/profile/Roushanak_Rahmat" target="_blank"><i class="fa fa-researchgate" aria-hidden="true"></i></a></li>
-                    </ul>
-                </div>
-            </div>
-        </div>
+      <button
+        id="mobile-menu-btn"
+        class="mobile-menu-btn"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+          <line x1="4" y1="7" x2="20" y2="7"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="17" x2="20" y2="17"></line>
+        </svg>
+      </button>
     </div>
-    <div id="experience" class="background-alt">
-        <h2 class="heading">Experience</h2>
-        <div id="experience-timeline">
+  </header>
 
-          <div data-date=" ">
-              <h3>IBM,</h3>
-              <h3><small><small> London, UK</small></small></h3>
-              <h4><b>Principal AI/GenAI Architect & Consultant</b></h4>
-              <p>
-                  Served as the primary technical expert and AI Architect to C-suite and executive stakeholders for major clients, driving strategic GenAI roadmaps and maximising business value. Architected end-to-end AI systems using LLMs, Retrieval-Augmented Generation (RAG), and multi-agent orchestration frameworks.
-              </p>
+  <div id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation">
+    <a href="#focus">Executive Focus</a>
+    <a href="#ai-math-lab">Interactive AI Lab</a>
+    <a href="#media">YouTube, Medium &amp; Talks</a>
+    <a href="#collaborate">Collaboration &amp; Contact</a>
+    <a href="#experience">Career Journey</a>
+    <a href="#projects">Projects Archive</a>
+    <a href="#publications">Patents &amp; Publications</a>
+  </div>
+
+  <main id="top">
+    <!-- ===================================================================
+         Hero — 3D Ambient Sculpture + Unified Name + Multi-Photo Carousel
+         =================================================================== -->
+    <section class="hero">
+      <canvas id="hero-3d-canvas" aria-hidden="true"></canvas>
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="hero-kicker hero-anim">
+              <span class="live-dot" aria-hidden="true"></span>
+              London, UK · 16+ Years in Enterprise AI &amp; Transformation
+            </div>
+
+            <h1 class="hero-name hero-anim">Dr Roushanak Rahmat</h1>
+
+            <p class="hero-titles hero-anim">
+              <span class="role-primary">Forward Deployed Engineer (GenAI &amp; Agentic AI)</span>
+              <span class="sep">·</span>
+              Principal Enterprise AI Architect
+              <span class="sep">·</span>
+              Solution Director
+            </p>
+
+            <p class="hero-summary hero-anim">
+              I partner with <strong>C-level leaders</strong> and engineering teams to architect, govern, and ship
+              production <strong>Agentic AI platforms</strong> on Google Cloud — turning ambitious AI strategy into
+              resilient enterprise systems. Backed by a PhD in AI, Cambridge Postdoc, and 3 US patent applications.
+            </p>
+
+            <div class="hero-sectors hero-anim" aria-label="Industries Served">
+              <span class="sector-chip">Banking &amp; Financial Services</span>
+              <span class="sector-chip">Energy</span>
+              <span class="sector-chip">Healthcare</span>
+              <span class="sector-chip">Global Enterprise</span>
+            </div>
+
+            <div class="hero-actions hero-anim">
+              <a href="#collaborate" class="btn btn--primary magnetic">Collaborate &amp; Enquire</a>
+              <a href="#media" class="btn btn--dark magnetic">Latest YouTube &amp; Medium</a>
+              <a href="#experience" class="btn btn--outline">Career Track Record</a>
+            </div>
+
+            <div class="social-row hero-anim" aria-label="Official Profiles">
+              <a class="social-pill" href="https://www.linkedin.com/in/roushanakrahmat/" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                LinkedIn
+              </a>
+              <a class="social-pill" href="https://youtube.com/@RoushanakRahmat" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.38.55A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.55 9.38.55 9.38.55s7.5 0 9.38-.55a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81ZM9.54 15.57V8.43L15.82 12l-6.28 3.57Z"/></svg>
+                YouTube
+              </a>
+              <a class="social-pill" href="https://medium.com/@roushanakrahmat" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.54 12a6.8 6.8 0 0 1-6.77 6.82A6.8 6.8 0 0 1 0 12a6.8 6.8 0 0 1 6.77-6.82A6.8 6.8 0 0 1 13.54 12zm7.42 0c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z"/></svg>
+                Medium
+              </a>
+              <a class="social-pill" href="https://github.com/RoushanakRahmat" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2Z"/></svg>
+                GitHub
+              </a>
+              <a class="social-pill" href="https://x.com/RoushanakRahmat" target="_blank" rel="noopener noreferrer">
+                X
+              </a>
+              <a class="social-pill" href="https://scholar.google.com/citations?hl=en&user=Y0uSLPIAAAAJ&view_op=list_works" target="_blank" rel="noopener noreferrer">
+                Google Scholar
+              </a>
+              <a class="social-pill" href="https://sessionize.com/roushanak-rahmat" target="_blank" rel="noopener noreferrer">
+                Sessionize
+              </a>
+            </div>
           </div>
 
-          <div data-date=" ">
-              <h3>QAHE Associate Professor,</h3>
-              <h3><small><small> UK</small></small></h3>
-              <h4><b>Associate Professor</b> (for Ulster, Solent, Roehampton, Middlesex Universities)</h4>
-              <p>
-                  Directed instruction delivery for high-demand Computer Science modules, consistently earning top student evaluations. Spearheaded talent development by supervising over 100 dissertations.
-              </p>
+          <!-- Luxury Interactive Multi-Photo Carousel + Clean Metrics -->
+          <div class="hero-gallery hero-stage-anim">
+            <div id="hero-carousel" class="hero-carousel" aria-label="Dr Roushanak Rahmat Photo Highlights">
+              <div class="carousel-viewport" title="Click photo to zoom · Hover to pause">
+                <div id="carousel-slides"></div>
+                <span id="carousel-counter" class="carousel-counter">01 / 06</span>
+                <button id="carousel-prev" class="carousel-nav carousel-nav--prev" type="button" aria-label="Previous photo">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" width="17" height="17"><polyline points="15 18 9 12 15 6"/></svg>
+                </button>
+                <button id="carousel-next" class="carousel-nav carousel-nav--next" type="button" aria-label="Next photo">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" width="17" height="17"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+                <div class="carousel-progress-track" aria-hidden="true">
+                  <div id="carousel-progress-fill" class="carousel-progress-fill"></div>
+                </div>
+              </div>
+
+              <div class="carousel-caption-bar">
+                <div class="carousel-caption-text">
+                  <strong id="carousel-title">Gemma Developer Day</strong>
+                  <p id="carousel-desc">Speaking on open models &amp; Google Cloud GenAI as a Google Developer Expert (AI &amp; Cloud).</p>
+                </div>
+                <div id="carousel-dots" class="carousel-dots" role="tablist" aria-label="Choose photo"></div>
+              </div>
+            </div>
+
+            <div class="hero-metrics">
+              <div class="metric-tile">
+                <strong>16+ Years</strong>
+                <span>AI &amp; Enterprise Delivery</span>
+              </div>
+              <div class="metric-tile">
+                <strong>C-Level</strong>
+                <span>Banking · Energy · Health</span>
+              </div>
+              <div class="metric-tile">
+                <strong>3 Patents</strong>
+                <span>US Patent Apps (2024)</span>
+              </div>
+              <div class="metric-tile">
+                <strong>100+</strong>
+                <span>Dissertations Supervised</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Infinite Luxury Marquee Ticker -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item">Google Developer Expert (AI &amp; Cloud) <span class="marquee-sep">✦</span></span>
+        <span class="marquee-item">Forward Deployed Engineer · GenAI &amp; Agentic AI <span class="marquee-sep">✦</span></span>
+        <span class="marquee-item">Top 100 Women in Tech 2025 <span class="marquee-sep">✦</span></span>
+        <span class="marquee-item">HeyGen Ambassador <span class="marquee-sep">✦</span></span>
+        <span class="marquee-item">Women Techmakers Ambassador <span class="marquee-sep">✦</span></span>
+        <span class="marquee-item">UN Women UK Delegate <span class="marquee-sep">✦</span></span>
+        <span class="marquee-item">Cambridge Postdoc · Queens' College <span class="marquee-sep">✦</span></span>
+        <span class="marquee-item">3 US Patent Applications <span class="marquee-sep">✦</span></span>
+        <!-- Duplicate for seamless loop -->
+        <span class="marquee-item">Google Developer Expert (AI &amp; Cloud) <span class="marquee-sep">✦</span></span>
+        <span class="marquee-item">Forward Deployed Engineer · GenAI &amp; Agentic AI <span class="marquee-sep">✦</span></span>
+        <span class="marquee-item">Top 100 Women in Tech 2025 <span class="marquee-sep">✦</span></span>
+        <span class="marquee-item">HeyGen Ambassador <span class="marquee-sep">✦</span></span>
+        <span class="marquee-item">Women Techmakers Ambassador <span class="marquee-sep">✦</span></span>
+        <span class="marquee-item">UN Women UK Delegate <span class="marquee-sep">✦</span></span>
+        <span class="marquee-item">Cambridge Postdoc · Queens' College <span class="marquee-sep">✦</span></span>
+        <span class="marquee-item">3 US Patent Applications <span class="marquee-sep">✦</span></span>
+      </div>
+    </div>
+
+    <!-- ===================================================================
+         Prominent Ambassadorships, Awards & Global Recognitions Strip
+         =================================================================== -->
+    <section class="honours-band" aria-label="Recognitions and Ambassadorships">
+      <div class="container">
+        <div class="honours-label">Global Recognitions, Awards &amp; Ambassadorships</div>
+        <div id="honours-grid" class="honours-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         What I Do Today — 2026 Executive Focus
+         =================================================================== -->
+    <section id="focus" class="section gsap-section">
+      <div class="container">
+        <div class="section-head gsap-stagger">
+          <div class="eyebrow">Current Executive Focus</div>
+          <h2 class="section-title">Shipping Production Agentic AI at Enterprise Scale</h2>
+          <p class="section-lead">
+            My day-to-day sits at the intersection of hands-on Forward Deployed Engineering and board-level Solution
+            Direction — helping regulated organisations move beyond AI demos to governed, measurable value.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card tilt-card gsap-stagger">
+            <span class="pillar-num">01 · FDE</span>
+            <h3>Forward Deployed Engineering (GenAI &amp; Agentic AI)</h3>
+            <p>
+              Embedding directly with engineering teams to design and ship production multi-agent harnesses, Gemini
+              Enterprise &amp; Vertex AI services, MCP/A2A/ADK orchestration, API mediation, evaluation, and
+              observability.
+            </p>
+            <div class="pillar-eq">π*(a | s) = argmax E[ Rₜ + γ · V(sₜ₊₁) ]</div>
+          </article>
+
+          <article class="pillar-card tilt-card gsap-stagger">
+            <span class="pillar-num">02 · Architecture</span>
+            <h3>Principal Architecture &amp; Solution Direction</h3>
+            <p>
+              Owning end-to-end solution architecture, platform standards, agent identity, auditability, and
+              security/risk/compliance alignment so enterprise AI scales safely across mission-critical workflows.
+            </p>
+            <div class="pillar-eq">cos(q, d) = (q · d) / (‖q‖ · ‖d‖)</div>
+          </article>
+
+          <article class="pillar-card tilt-card gsap-stagger">
+            <span class="pillar-num">03 · C-Level Impact</span>
+            <h3>C-Suite Strategy Across Regulated Sectors</h3>
+            <p>
+              Partnering with executives across Banking &amp; Financial Services, Energy, Healthcare, and Global
+              Enterprise to shape AI operating models, ROI-driven roadmaps, and responsible AI governance.
+            </p>
+            <div class="pillar-eq">H(p, q) = −Σ p(x) · log q(x)</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SIGNATURE SECTION — Interactive AI & Applied Math Lab
+         =================================================================== -->
+    <section id="ai-math-lab" class="section section--warm gsap-section">
+      <div class="container">
+        <div class="section-head gsap-stagger">
+          <div class="eyebrow">Interactive AI &amp; Applied Math Lab</div>
+          <h2 class="section-title">The Equations Behind My Work</h2>
+          <p class="section-lead">
+            From Transformer attention and multi-agent routing to Radon transforms, diffusion tensors, and level-set
+            PDEs — adjust the live parameters below to explore the real mathematics behind my AI systems.
+          </p>
+        </div>
+
+        <div class="lab-shell gsap-stagger">
+          <div class="lab-tabs" role="tablist" aria-label="Interactive AI and Applied Math Equations">
+            <button type="button" class="lab-tab active" role="tab" aria-selected="true" data-lab-tab="attention">
+              <span class="lab-tab-num">01 · Agentic AI</span>
+              <strong>Attention &amp; Tool Routing</strong>
+            </button>
+            <button type="button" class="lab-tab" role="tab" aria-selected="false" data-lab-tab="radon">
+              <span class="lab-tab-num">02 · 3 US Patents</span>
+              <strong>CBCT &amp; Radon Transform</strong>
+            </button>
+            <button type="button" class="lab-tab" role="tab" aria-selected="false" data-lab-tab="dti">
+              <span class="lab-tab-num">03 · Cambridge Postdoc</span>
+              <strong>Diffusion Tensor Math</strong>
+            </button>
+            <button type="button" class="lab-tab" role="tab" aria-selected="false" data-lab-tab="levelset">
+              <span class="lab-tab-num">04 · PhD Vision</span>
+              <strong>Level Set PDE Contour</strong>
+            </button>
           </div>
 
-            <div data-date=" ">
-                <h3>Elekta,</h3>
-                <h3><small><small> UK</small></small></h3>
-                <h4><b>Principal AI/ML Scientist & Innovator</b></h4>
-                <p>
-                    Pioneered and deployed mission-critical Deep Learning and Computer Vision solutions for radiotherapy systems, enhancing clinical product efficacy. Innovated core AI algorithms for medical imaging, resulting in multiple US patents for advanced image reconstruction and segmentation.
-                </p>
+          <div class="lab-stage">
+            <div class="lab-info">
+              <span id="lab-eq-tag" class="lab-eq-tag">2026 · FDE &amp; Enterprise Agentic AI</span>
+              <h3 id="lab-eq-title">Scaled Dot-Product Attention &amp; Agent Routing</h3>
+              <div id="lab-eq-formula" class="lab-formula-box">Attention(Q, K, V) = softmax( (Q · Kᵀ) / (τ · √dₖ) ) · V</div>
+              <p id="lab-eq-explain" class="lab-explain"></p>
+              <div id="lab-controls" class="lab-controls"></div>
             </div>
 
-
-            <div data-date=" ">
-                <h3>The Institute of Cancer Research,</h3>
-                <h3><small><small>University of London, UK</small></small></h3>
-                <h4><b>Lead AI Research Scientist</b>, Artificial Intelligence</h4>
-                <p>
-                    Pioneered a hybrid Deep Learning model for high-accuracy, early lung cancer detection, successfully integrating multi-modal data streams including CT scans. Published high-impact research in peer-reviewed journals, focusing on the application of Computer Vision and AI in oncology.
-                </p>
+            <div class="lab-canvas-wrap">
+              <canvas id="lab-canvas" aria-label="Interactive AI and applied mathematics simulation"></canvas>
+              <div id="lab-readout" class="lab-readout">Live telemetry initializing…</div>
             </div>
-
-            <div data-date=" ">
-                <h3>University of Cambridge</h3>
-                <h3><small><small>Cambridge Brain Tumour Imaging Laboratory, UK</small></small></h3>
-                <h4><b>AI Innovation Specialist</b> in Healthcare</h4>
-                <p>
-                    Developed and deployed advanced Deep Learning and computational imaging solutions, specialising in high-accuracy glioma tumour image segmentation. Engineered AI models to not only segment tumour shape but also provide predictive analysis of tumour recurrence.
-                </p>
-            </div>
-
-            <div data-date=" ">
-                <h3>Queens’ College,</h3>
-                <h3><small><small>University of Cambridge, UK</small></small></h3>
-                <h4><b>Postdoctoral Research Associate</b>, Deep Learning in Medical Imaging</h4>
-                <p>
-                    Awarded highly selective Postdoctoral Scholar position (1 of 10 global), validating scientific excellence.
-                </p>
-            </div>
-
-            <div data-date=" ">
-                <h3>Amirkabir University of Technology</h3>
-                <h3><small><small>Image Processing & Pattern Recognition Laboratory, Iran</small></small></h3>
-                <h4><b>Visiting Scholar</b>, Artificial Intelligence in Image Analysis</h4>
-            </div>
-
-            <div data-date=" ">
-                <h3>University of St. Andrews,</h3>
-                <h3><small><small>School of Computer Science, UK</small></small></h3>
-                <h4><b>Data Scientist</b></h4>
-                <p>
-                    Spearheaded the development and deployment of a mobile application (Android) in partnership with the School of Geography for city designs, and led a team to create the Arclight Android app for early glaucoma detection in developing countries.
-                </p>
-            </div>
-
-            <div data-date=" ">
-                <h3>Heriot-Watt Univerity, <small><small>UK</small></small></h3>
-                <h4><b>Teaching Assistant</b></h4>
-                <p>Courses: Signal Processing, Digital Image Processing, Circuit Analysis, C++ </p>
-            </div>
-
-            <div data-date=" ">
-                <h3>University Technology Petronas, <small><small>Malaysia</small></small></h3>
-                <h4><b>Teaching Assistant</b></h4>
-                <p>Courses: Numerical Methods, Signals and Systems, Image Processing </p>
-            </div>
-
-            <div data-date=" ">
-                <h3>Alcatel-Lucent, <small><small>Malaysia</small></small></h3>
-                <h4><b>Intern Engineer</b>, Telecommunication</h4>
-            </div>
-
+          </div>
         </div>
-    </div>
-    <div id="education">
-        <h2 class="heading">Education</h2>
-        <div class="education-block">
-            <h3>Heriot-Watt University <small><small>in collaboration with</small></small> The University of Edinburgh</h3>
-            <h4>PhD in AI: Image Processing & Computer Vision</h4>
-            <p>
-              Institute of Sensors, Signals and Systems – Institute for Digital Communications – Cancer Research Center
+
+        <div class="formula-strip gsap-stagger" aria-label="Additional Foundational Equations">
+          <div class="formula-pill">
+            <code>A = U · Σ · Vᵀ</code>
+            <span>Singular Value Decomposition · Signal &amp; Biometrics</span>
+          </div>
+          <div class="formula-pill">
+            <code>∂u / ∂t = ∇ · (D ∇u)</code>
+            <span>Diffusion PDE · Medical Imaging &amp; Denoising</span>
+          </div>
+          <div class="formula-pill">
+            <code>P(y | x) ∝ P(x | y) · P(y)</code>
+            <span>Bayesian Inference · Uncertainty &amp; Clinical AI</span>
+          </div>
+          <div class="formula-pill">
+            <code>L = −Σ yᵢ log(ŷᵢ) + λ‖w‖²</code>
+            <span>Regularised Loss · Generalisation at Enterprise Scale</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Watch · Read · On Stage (YouTube, Medium & Famous Talks)
+         =================================================================== -->
+    <section id="media" class="section section--white">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <div class="eyebrow">Thought Leadership &amp; Content</div>
+            <h2 class="section-title">Latest YouTube, Medium &amp; Famous Talks</h2>
+            <p class="section-lead">
+              Practical engineering deep dives on multi-agent harnesses, Responsible AI, Google Cloud, and
+              production GenAI — published on YouTube, Google Cloud Medium, LinkedIn, X, and international stages.
             </p>
-            <ul>
-                <li>
-                Thesis: Monitoring of lung cancer patients during radiotherapy using combined texture and level set analysis of CBCT Images.
-              </li>
-          </ul>
+          </div>
+
+          <div class="tab-switcher" role="tablist" aria-label="Content Channels">
+            <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-media-tab="youtube">▶ YouTube (6)</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-media-tab="medium">✍ Medium Blogs (6)</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-media-tab="talks">🎤 Famous Talks</button>
+          </div>
         </div>
-        <div class="education-block">
-            <h3>Oxford Machine Learning Summer School</h3>
-            <span class="education-date"> </span>
-            <h4></h4>
-            <ul>
-                <li>
-                    Courses included: Representation learning, vision, NLP, reinforcement learning, Statistical ML, bayesian ML, Gaussian processes, causal ML, Medical imaging, EHR and genomics <a href="https://www.oxfordml.school/2021"target="_blank">[OxML'21]</a>
-                </li>
-            </ul>
+
+        <div class="media-panel" data-media-panel="youtube">
+          <div id="yt-grid" class="yt-grid"></div>
+          <div style="margin-top:1.4rem;text-align:right;">
+            <a class="inline-link" href="https://youtube.com/@RoushanakRahmat" target="_blank" rel="noopener noreferrer">
+              Visit full YouTube channel (@RoushanakRahmat) ↗
+            </a>
+          </div>
         </div>
-        <div class="education-block">
-            <h3>International Computer Vision Summer School</h3>
-            <span class="education-date"> </span>
-            <h4></h4>
-            <ul>
-                <li>
-                    Courses included: Deep Learning, Machine Learning for Computer Vision <a href="http://svg.dmi.unict.it/icvss2013/index.html"target="_blank">[ICVSS'13]</a>
-                </li>
-            </ul>
+
+        <div class="media-panel" data-media-panel="medium" hidden>
+          <div id="medium-grid" class="medium-grid"></div>
+          <div style="margin-top:1.4rem;text-align:right;">
+            <a class="inline-link" href="https://medium.com/@roushanakrahmat" target="_blank" rel="noopener noreferrer">
+              Read all articles on Medium (@roushanakrahmat) ↗
+            </a>
+          </div>
         </div>
-        <div class="education-block">
-            <h3>University Technology Petronas</h3>
-            <h4>MSc by Research, Image Processing</h4>
+
+        <div class="media-panel" data-media-panel="talks" hidden>
+          <div class="talks-layout">
+            <div class="stage-card">
+              <img src="assets/images/novi-table.jpg" alt="Dr Roushanak Rahmat at The Novi Awards" />
+              <div class="stage-card-body">
+                <h3>Keynotes, Developer Days &amp; Global Summits</h3>
+                <p>
+                  Google Developer Expert (AI &amp; Cloud), HeyGen Ambassador, Women Techmakers Ambassador, UN Women
+                  UK Delegate, and Sessionize Most Active Speaker (2025).
+                </p>
+                <div style="display:flex;flex-wrap:wrap;gap:0.65rem;">
+                  <a href="https://sessionize.com/roushanak-rahmat" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+                    Sessionize Profile ↗
+                  </a>
+                  <a href="#collaborate" class="btn btn--outline">Invite to Speak</a>
+                </div>
+              </div>
+            </div>
+
+            <div id="talks-list" class="talks-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Collaboration Models & REAL Working Contact Form (Web3Forms)
+         =================================================================== -->
+    <section id="collaborate" class="section section--warm gsap-section">
+      <div class="container">
+        <div class="section-head gsap-stagger">
+          <div class="eyebrow">Collaboration &amp; Advisory</div>
+          <h2 class="section-title">Work With Dr Roushanak Rahmat</h2>
+          <p class="section-lead">
+            Engagements are scoped individually — whether you're a leadership team architecting enterprise AI, a
+            conference organiser, or an AI technology brand looking for authentic technical content.
+          </p>
+        </div>
+
+        <div class="collab-grid">
+          <article class="collab-card tilt-card gsap-stagger">
+            <div class="collab-kicker">Model 01 · Advisory</div>
+            <h3>Executive Advisory &amp; Architecture Review</h3>
             <p>
-              Department of Electrical & Electronics Engineering
+              Strategic sounding board for CTOs, VPs of AI, and enterprise teams designing governed Agentic AI and
+              Google Cloud GenAI platforms.
             </p>
-            <ul>
-                <li>
-                    Thesis: 3D shape reconstruction using shape from focus
-                </li>
+            <ul class="collab-list">
+              <li>C-level AI strategy &amp; roadmaps</li>
+              <li>Multi-agent architecture review</li>
+              <li>Governance &amp; production readiness</li>
             </ul>
-        </div>
-        <div class="education-block">
-            <h3>University Technology Petronas</h3>
-            <h4>BEng(Hons), Electrical & Electronics Engineering (Instrumentation & Control)</h4>
+            <button type="button" class="btn btn--outline" data-select-topic="Executive AI Advisory & Architecture Review">
+              Enquire About Advisory →
+            </button>
+          </article>
+
+          <article class="collab-card tilt-card gsap-stagger">
+            <div class="collab-kicker">Model 02 · Stage &amp; Labs</div>
+            <h3>Keynotes, Panels &amp; Technical Workshops</h3>
             <p>
-              Department of Electrical & Electronics Engineering
+              High-impact keynotes, executive briefings, and hands-on engineering workshops for international
+              conferences and enterprise AI days.
             </p>
-            <ul>
-                <li>
-                    Thesis: Online signature verification (by data glove) using SVD method
-                </li>
+            <ul class="collab-list">
+              <li>International keynotes &amp; panels</li>
+              <li>Hands-on Multi-Agent / ADK labs</li>
+              <li>Responsible AI engineering sessions</li>
             </ul>
-        </div>
-        </div>
-    <div id="projects" class="background-alt">
-        <h2 class="heading">Projects</h2>
-        <div class="container">
-            <div class="row">
+            <button type="button" class="btn btn--outline" data-select-topic="Keynote Speaking / Technical Workshop">
+              Invite to Speak →
+            </button>
+          </article>
 
-              <div class="project shadow-large">
-                  <div class="project-image">
-                      <img src="images/CBEHx.jpg" />
-                  </div>
-                  <div class="project-info">
-                      <h3>AI online course</h3>
-                      <p style="text-align:left;">Designed and created an online intermediate-level course covering the principles of AI. This consists of video lectures (in the topics of: CNN, RNN, NLP and GAN), python coding lectures, coding assignments and quizzes in each module.</p>
-                      <a href="https://www.cbehx.co.uk/all-courses/"target="_blank">View Project</a>
-                  </div>
-                  </div>
-              <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/lung.jpg" />
-                    </div>
-                    <div class="project-info">
-                        <h3>Deep learning for survival prediction</h3>
-                        <p style="text-align:left;">Built a novel deep learning architecture for early detection of cancer. Predicting site of lung cancer initiation and progression using merged image screening and patient’s demographic data in one network (NLST dataset).</p>
-                        </div>
-                    </div>
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/Unet_retina.jpg" />
-                    </div>
-                    <div class="project-info">
-                        <h3>Deep learning for vessel tree segmentation</h3>
-                        <p style="text-align:left;">Studied differet types of U-net model for the retina vessel segmentation application.</p>
-                    </div>
-                    </div>
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/brainn.jpg" />
-                    </div>
-                    <div class="project-info">
-                        <h3>Automatic computational analysis of multi-modal brain tumour imaging</h3>
-                        <p style="text-align:left;">Developed and applied image segmentation models, in particular deep learning, for automatic segmentation of glioma and vestibular schwannoma before treatment and prediction of progression pattern after treatment, using conventional structural and diffusion tensor images</p>
-                        <a href="https://www.sciencedirect.com/science/article/pii/S0010482520301815"target="_blank">View Project</a>
-                    </div>
-                    </div>
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/LS.jpg" />
-                    </div>
-                    <div class="project-info">
-                        <h3>New level set model in follow up radiotherapy image analysis</h3>
-                        <p style="text-align:left;">Developed new level set segmentation model with the least amount of dependency to its parameter settings</p>
-                        <a href="https://link.springer.com/chapter/10.1007/978-3-319-60964-5_24"target="_blank">View Project</a>
-                    </div>
-                    </div>
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/retina.jpg" />
-                    </div>
-                    <div class="project-info">
-                        <h3>Automatic segmentation of optic nerve using Archlight images</h3>
-                        <p style="text-align:left;">Automatic segmentation of the optic nerve’s (to calculate cup to disc ratio) for earlier detection of glaucoma.</p>
-                        </div>
-                    </div>
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/LungPhD.jpg" />
-                    </div>
-                    <div class="project-info">
-                        <h3>Monitoring of lung cancer patients during radiotherapy using combined texture and level set analysis of CBCT Images</h3>
-                        <a href="https://www.ros.hw.ac.uk/handle/10399/3349"target="_blank">View Project</a>
-                    </div>
-                    </div>
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/SFF.jpg" />
-                    </div>
-                    <div class="project-info">
-                        <h3>3D shape reconstruction using shape from focus</h3>
-                        <p style="text-align:left;">Recovering the depth information of an object from a sequence of 2D images with varying focus is known as shape from focus.</p>
-                        <a href="http://utpedia.utp.edu.my/3039/1/Thesis-Roushanak_Rahmat-G01224-July2009toDecember2011-MSc_in_EEE.pdf"target="_blank">View Project</a>
-                    </div>
-                    </div>
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/dataglove.jpg" />
-                    </div>
-                    <div class="project-info">
-                        <h3>Online signature verification (by data glove) using SVD</h3>
-                        <p style="text-align:left;">The SVD technique is used to find r-singular vectors sensing the maximal energy of the signature data using data glove. </p>
-                        <a href="http://utpedia.utp.edu.my/8809/1/2009%20-%20Online%20Signure%20Verification%20using%20SVD%20Method.pdf"target="_blank">View Project</a>
-                    </div>
-                    </div>
-                </div>
+          <article class="collab-card tilt-card gsap-stagger">
+            <div class="collab-kicker">Model 03 · Creator &amp; Brands</div>
+            <h3>Technical Content &amp; Brand Partnerships</h3>
+            <p>
+              Authentic technical storytelling, product launches, architecture reviews, and tutorials across my
+              developer &amp; executive audience.
+            </p>
+            <ul class="collab-list">
+              <li>YouTube deep dives &amp; demos</li>
+              <li>Medium &amp; technical reports</li>
+              <li>LinkedIn &amp; X (Twitter) spotlights</li>
+            </ul>
+            <button type="button" class="btn btn--outline" data-select-topic="Technical Content / Brand Partnership (YouTube, Medium, LinkedIn, X)">
+              Request Media Kit →
+            </button>
+          </article>
+
+          <article class="collab-card tilt-card gsap-stagger">
+            <div class="collab-kicker">Model 04 · Leadership</div>
+            <h3>Executive Roles, Academia &amp; Mentorship</h3>
+            <p>
+              Open to conversations around senior Principal / Solution Director / FDE leadership opportunities,
+              academic panels, and Women in Tech initiatives.
+            </p>
+            <ul class="collab-list">
+              <li>Principal / Director / FDE roles</li>
+              <li>Guest lectures &amp; advisory boards</li>
+              <li>Women in Tech &amp; UN Women UK</li>
+            </ul>
+            <button type="button" class="btn btn--outline" data-select-topic="Leadership Role / Academic Collaboration">
+              Start a Conversation →
+            </button>
+          </article>
         </div>
+
+        <!-- Real Contact Form + Direct Channels -->
+        <div id="contact-panel" class="contact-panel">
+          <div class="contact-info">
+            <div class="eyebrow">Direct Inquiry</div>
+            <h3>Send a message directly or connect on LinkedIn</h3>
+            <p>
+              Every engagement — from advisory and technical workshops to YouTube/Medium/LinkedIn/X brand
+              partnerships — is tailored to scope and impact. Media Kit and advisory scope details are shared upon
+              request.
+            </p>
+            <ul class="contact-bullets">
+              <li><strong>Fastest direct channel:</strong> LinkedIn DM for leadership, speaking &amp; partnerships</li>
+              <li><strong>Conference organisers:</strong> Book or review speaker bio via Sessionize</li>
+              <li><strong>Email form:</strong> Privacy-protected delivery directly to inbox (zero exposed email)</li>
+            </ul>
+            <div class="contact-links">
+              <a href="https://www.linkedin.com/in/roushanakrahmat/" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+                Message on LinkedIn ↗
+              </a>
+              <a href="https://sessionize.com/roushanak-rahmat" target="_blank" rel="noopener noreferrer" class="btn btn--outline">
+                Sessionize Profile ↗
+              </a>
+            </div>
+          </div>
+
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="inq-name">Your Name *</label>
+                <input id="inq-name" name="name" type="text" placeholder="Your full name" required />
+              </div>
+              <div class="field">
+                <label for="inq-email">Your Email *</label>
+                <input id="inq-email" name="email" type="email" placeholder="you@company.com" required />
+              </div>
+            </div>
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="inq-org">Organisation / Brand</label>
+                <input id="inq-org" name="organisation" type="text" placeholder="Company, Conference or Brand" />
+              </div>
+              <div class="field">
+                <label for="inq-topic">Collaboration Model</label>
+                <select id="inq-topic" name="topic">
+                  <option value="Executive AI Advisory & Architecture Review">Executive AI Advisory &amp; Architecture Review</option>
+                  <option value="Keynote Speaking / Technical Workshop">Keynote Speaking / Technical Workshop</option>
+                  <option value="Technical Content / Brand Partnership (YouTube, Medium, LinkedIn, X)">Brand Partnership (YouTube / Medium / LinkedIn / X)</option>
+                  <option value="Leadership Role / Academic Collaboration">Leadership Role / Academic Collaboration</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="inq-msg">Brief (goals, timeline, or event details) *</label>
+              <textarea id="inq-msg" name="message" placeholder="Share a quick overview of what you're looking to build, host, or collaborate on..." required></textarea>
+            </div>
+
+            <div style="display:flex;flex-wrap:wrap;align-items:center;gap:0.9rem;">
+              <button id="form-submit-btn" type="submit" class="btn btn--dark">Send Inquiry</button>
+              <span style="font-family:var(--font-mono);font-size:0.72rem;color:var(--ink-muted);">Powered by Web3Forms · Privacy-first</span>
+            </div>
+            <div id="form-status" class="form-status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Career Journey — Enterprise Leadership & Cambridge Postdoc
+         =================================================================== -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <div class="eyebrow">16+ Years Track Record</div>
+            <h2 class="section-title">Career Journey Across Industry &amp; Cambridge</h2>
+            <p class="section-lead">
+              Leading enterprise GenAI and Agentic AI transformation today — grounded in clinical product
+              innovation, a Queens' College Cambridge Postdoc, and university leadership.
+            </p>
+          </div>
+
+          <div class="tab-switcher" role="group" aria-label="Filter career timeline">
+            <button type="button" class="tab-btn active" data-exp-filter="all">All Roles</button>
+            <button type="button" class="tab-btn" data-exp-filter="industry">Enterprise &amp; Industry</button>
+            <button type="button" class="tab-btn" data-exp-filter="academia">Cambridge &amp; Academia</button>
+          </div>
+        </div>
+
+        <div id="timeline-list" class="timeline"></div>
+
+        <div class="earlier-wrap">
+          <button id="earlier-toggle" type="button" class="btn btn--outline">
+            Show Earlier Academic &amp; Visiting Appointments (4) ▾
+          </button>
+          <div id="earlier-grid" class="earlier-grid" hidden></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Deep Science Roots — Original Visual Projects Gallery (All 9!)
+         =================================================================== -->
+    <section id="projects" class="section section--white">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <div class="eyebrow">Deep Science &amp; Applied AI Archive</div>
+            <h2 class="section-title">Selected Courses, Open Source &amp; Research Projects</h2>
+            <p class="section-lead">
+              The scientific and engineering foundation behind my enterprise architecture work — spanning AI
+              curriculum design, open-source U-Net vision models, clinical deep learning, and 3D computer vision.
+              Click any visual to enlarge.
+            </p>
+          </div>
+
+          <div class="tab-switcher" role="group" aria-label="Filter projects">
+            <button type="button" class="tab-btn active" data-proj-filter="all">All (9)</button>
+            <button type="button" class="tab-btn" data-proj-filter="teaching">Teaching &amp; OSS</button>
+            <button type="button" class="tab-btn" data-proj-filter="medical">Medical &amp; Oncology AI</button>
+            <button type="button" class="tab-btn" data-proj-filter="vision">3D &amp; Sensors</button>
+          </div>
+        </div>
+
+        <div id="projects-grid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Patents & Peer-Reviewed Publications
+         =================================================================== -->
+    <section id="publications" class="section section--warm">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Intellectual Property &amp; Publications</div>
+          <h2 class="section-title">3 US Patents &amp; 18 Peer-Reviewed Publications</h2>
+        </div>
+
+        <div id="patents-grid" class="patents-grid"></div>
+
+        <div class="pub-controls">
+          <input
+            id="pub-search"
+            class="search-input"
+            type="search"
+            placeholder="Search papers by title, journal, or year…"
+            aria-label="Search publications"
+          />
+          <div class="tab-switcher" role="group" aria-label="Filter publications">
+            <button type="button" class="tab-btn active" data-pub-filter="all">All (18)</button>
+            <button type="button" class="tab-btn" data-pub-filter="journal">Journals</button>
+            <button type="button" class="tab-btn" data-pub-filter="conference">Conferences</button>
+            <button type="button" class="tab-btn" data-pub-filter="thesis">Theses</button>
+          </div>
+        </div>
+
+        <div id="pub-list" class="pub-list"></div>
+
+        <div class="pub-footer">
+          <span id="pub-count" class="footer-copy"></span>
+          <div style="display:flex;flex-wrap:wrap;gap:0.85rem;align-items:center;">
+            <button id="pub-expand-btn" type="button" class="btn btn--outline"></button>
+            <a
+              class="inline-link"
+              href="https://scholar.google.com/citations?hl=en&user=Y0uSLPIAAAAJ&view_op=list_works"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Google Scholar Profile ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Technical Stack & Education
+         =================================================================== -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Capabilities &amp; Education</div>
+          <h2 class="section-title">Technical Architecture Stack &amp; Academic Credentials</h2>
+        </div>
+
+        <div id="skills-grid" class="skills-grid" style="margin-bottom:2.5rem;"></div>
+
+        <div class="edu-grid">
+          <article class="edu-card">
+            <div class="deg">PhD in Artificial Intelligence</div>
+            <h3>Computer Vision &amp; Image Processing</h3>
+            <div class="school">Heriot-Watt University · in collaboration with The University of Edinburgh</div>
+            <p>
+              Institute of Sensors, Signals &amp; Systems · Cancer Research Centre. Doctoral research on CBCT
+              radiomics and level set analysis for lung cancer radiotherapy monitoring.
+            </p>
+          </article>
+
+          <article class="edu-card">
+            <div class="deg">MSc by Research</div>
+            <h3>Image Processing &amp; 3D Computer Vision</h3>
+            <div class="school">University Technology PETRONAS</div>
+            <p>
+              Dept. of Electrical &amp; Electronics Engineering. Thesis: 3D shape reconstruction using shape from
+              focus with LULU operators and discrete pulse transform.
+            </p>
+          </article>
+
+          <article class="edu-card">
+            <div class="deg">BEng (Hons)</div>
+            <h3>Electrical &amp; Electronics Engineering</h3>
+            <div class="school">University Technology PETRONAS · Instrumentation &amp; Control</div>
+            <p>
+              Thesis: Online signature verification using reduced-sensor data glove and Singular Value Decomposition.
+            </p>
+          </article>
+
+          <article class="edu-card">
+            <div class="deg">Specialist Research Schools</div>
+            <h3>Oxford ML (OxML '21) &amp; ICVSS '13</h3>
+            <div class="school">Oxford Machine Learning &amp; International Computer Vision Schools</div>
+            <p>
+              Representation learning, Bayesian &amp; causal ML, NLP, reinforcement learning, medical imaging, EHR,
+              and genomics.
+              <a class="inline-link" href="https://www.oxfordml.school/2021" target="_blank" rel="noopener noreferrer" style="margin-left:0.3rem;">OxML'21 ↗</a>
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Beyond the Slides — Real Moments Gallery
+         =================================================================== -->
+    <section id="moments" class="section section--white">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Community &amp; Life Beyond the Slides</div>
+          <h2 class="section-title">Stages, Awards, Robotics &amp; Global Moments</h2>
+          <p class="section-lead">
+            A glimpse behind the architecture diagrams — developer communities, Women in Tech celebrations,
+            robotics labs, and curiosity around the world. Click any photo to enlarge.
+          </p>
+        </div>
+
+        <div id="moments-grid" class="moments-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-label="Image Preview">
+    <div class="lightbox-inner">
+      <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close image preview">×</button>
+      <img id="lightbox-img" src="" alt="" />
+      <div id="lightbox-cap" class="lightbox-cap"></div>
     </div>
-    <div id="skills">
-        <h2 class="heading">Skills</h2>
-        <div class="skills-container">
+  </div>
 
-            <div class="skills-group">
-                <h3>Generative AI & LLMs</h3>
-                <ul>
-                    <li>Generative AI (LLMs, RAG, Agent Frameworks, Function Calling)</li>
-                    <li>Prompt Engineering</li>
-                    <li>LangChain, LangGraph, Agentspace</li>
-                    <li>Gemini, ChatGPT, Amazon Bedrock</li>
-                    <li>MCP, ADK, A2A</li>
-                </ul>
-            </div>
-
-            <div class="skills-group">
-                <h3>Cloud Platforms</h3>
-                <ul>
-                    <li>GCP (Expert): Vertex AI, BigQuery, Looker, Compute Engine</li>
-                    <li>AWS, Azure, IBM watsonx</li>
-                </ul>
-                <h3>MLOps</h3>
-                <ul>
-                    <li>CI/CD, Docker, Terraform</li>
-                    <li>Kubeflow, Git, GitHub, Airflow</li>
-                </ul>
-            </div>
-
-            <div class="skills-group">
-                <h3>Programming (Expert)</h3>
-                <ul>
-                    <li>Python (TensorFlow, Keras, PyTorch, Pytest)</li>
-                    <li>Pandas, Numpy, Scikit-Learn, SciPy, Matplotlib</li>
-                    <li>C/C++, Java, MATLAB, R</li>
-                </ul>
-                <h3>Machine Learning</h3>
-                <ul>
-                    <li>Deep Learning, NLP, Computer Vision</li>
-                    <li>Time Series Analysis, Reinforcement Learning, Anomaly Detection</li>
-                </ul>
-            </div>
-
-            <div class="skills-group">
-                <h3>Tools and Databases</h3>
-                <ul>
-                    <li>SQL (Advanced): PostgreSQL, MySQL</li>
-                    <li>Vector Stores (ChromaDB, AlloyDB, BigQuery)</li>
-                    <li>ETL/ELT, Data Warehousing, PowerBI</li>
-                </ul>
-                <h3>Specialised & Methodologies</h3>
-                <ul>
-                    <li>Medical Imaging (FSL, 3D Slicer, ImageJ)</li>
-                    <li>Agile, Jira, Confluence, IBM Garage</li>
-                </ul>
-            </div>
-        </div>
+  <!-- Clean, Timeless Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-copy">
+        &copy; <span id="current-year">2026</span> Dr Roushanak Rahmat · London, UK
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:1rem;align-items:center;">
+        <a class="inline-link" href="https://www.linkedin.com/in/roushanakrahmat/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="inline-link" href="https://youtube.com/@RoushanakRahmat" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a class="inline-link" href="https://medium.com/@roushanakrahmat" target="_blank" rel="noopener noreferrer">Medium</a>
+        <a class="inline-link" href="https://x.com/RoushanakRahmat" target="_blank" rel="noopener noreferrer">X</a>
+        <a class="inline-link" href="https://github.com/RoushanakRahmat" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="inline-link" href="#top">Top ↑</a>
+      </div>
     </div>
-    <div id="Publication">
-        <h2 class="heading">Intellectual Property & Publications</h2>
-            <h3 style="text-align:left; margin-top: 30px;">Intellectual Property (US Patent Applications)</h3>
-            <p style="text-align:left;">1. <b>Rahmat R</b>, et al., Techniques for processing CBCT projections. US Patent App. 18/157,524 (2024). </p>
-            <p style="text-align:left;">2. <b>Rahmat R</b>, et al., Techniques for removing scatter from CBCT projections. US Patent App. 18/157,504 (2024). </p>
-            <p style="text-align:left;">3. <b>Rahmat R</b>, et al., Techniques for adaptive radiotherapy based on CBCT projection correction and reconstruction. US Patent App. 18/157,531 (2024). </p>
+  </footer>
 
-            <h3 style="text-align:left; margin-top: 30px;">Peer-Reviewed Publications</h3>
-            <p style="text-align:left;">4. <b>Rahmat R</b>, et al., Radiomics-Led Monitoring of Non-small Cell Lung Cancer Patients During Radiotherapy. In 25th Annual Conference on Medical Image Understanding and Analysis 2021 (pp. 532-546). Springer.<a href="https://link.springer.com/chapter/10.1007/978-3-030-52791-4_4" target="_blank">[Publisher's link]</a> <a href="https://scholar.googleusercontent.com/scholar.bib?q=info:R21ilOuevEIJ:scholar.google.com/&output=citation&scisdr=CgXdYspaEJSh0l5eM_8:AAGBfm0AAAAAYdtYK_8xIe_hoRLlGiL5u-EI4PYaJwCY&scisig=AAGBfm0AAAAAYdtYKySMsFe6l3iiIuIc7EEoPII4QQlG&scisf=4&ct=citation&cd=-1&hl=en&scfhb=1" target="_blank">[Bibtex]</a></p>
-            <p style="text-align:left;">5. Wan Y, <b>Rahmat R</b>, Price SJ. Deep learning for glioblastoma segmentation using preoperative magnetic resonance imaging identifies volumetric features associated with survival. Acta Neurochirurgica. 2020 Jul 13:1-4.<a href="https://link.springer.com/article/10.1007/s00701-020-04483-7" target="_blank">[Publisher's link]</a> <a href="https://scholar.googleusercontent.com/scholar.bib?q=info:U5z4mAQhRGsJ:scholar.google.com/&output=citation&scisdr=CgXdYspaEJSh0l5cNa8:AAGBfm0AAAAAYdtaLa8_dtLahep02rgc8XTxdJTO173I&scisig=AAGBfm0AAAAAYdtaLWlk73ykeYSqLXHANFmfflA5qBf&scisf=4&ct=citation&cd=-1&hl=en&scfhb=1" target="_blank">[Bibtex]</a></p>
-            <p style="text-align:left;">6. <b>Rahmat R</b>, Saednia K, Khani MR, Rahmati M, Jena R, Price SJ. Multi-scale segmentation in GBM treatment using diffusion tensor imaging. Computers in Biology and Medicine. 2020 May 22:103815.<a href="https://www.sciencedirect.com/science/article/pii/S0010482520301815" target="_blank">[Publisher's link]</a> <a href="https://scholar.googleusercontent.com/scholar.bib?q=info:bE9apoJf6SUJ:scholar.google.com/&output=citation&scisdr=CgXdYspaEJSh0l5cGmk:AAGBfm0AAAAAYdtaAmnpIwAvob7ZNlaSyGYhBqr8764C&scisig=AAGBfm0AAAAAYdtaAprNnsnD4DpJzOAI7IfH4qNfTMrS&scisf=4&ct=citation&cd=-1&hl=en&scfhb=1" target="_blank">[Bibtex]</a></p>
-            <p style="text-align:left;">7. Stefani A, <b>Rahmat R</b>, Harris-Birtill D. Autofocus Net: Auto-focused 3D CNN for Brain Tumour Segmentation. InAnnual Conference on Medical Image Understanding and Analysis 2020 Jul 15 (pp. 43-55). Springer, Cham. <a href="https://link.springer.com/chapter/10.1007/978-3-030-52791-4_4" target="_blank">[Publisher's link]</a> <a href="https://scholar.googleusercontent.com/scholar.bib?q=info:7LzVVHnqz78J:scholar.google.com/&output=citation&scisdr=CgXdYspaEJSh0l5cvkc:AAGBfm0AAAAAYdtapkd0cvmQ6AhY07nxflNXkR_otu7t&scisig=AAGBfm0AAAAAYdtapu4Uxl862sQMRXaJnY-ykOlrom5x&scisf=4&ct=citation&cd=-1&hl=en" target="_blank">[Bibtex]</a></p>
-            <p style="text-align:left;">8. <b>Rahmat R</b>, Brochu F, Li C, Sinha R, Price SJ, Jena R. Semi-automated construction of patient individualised clinical target volumes for radiotherapy treatment of glioblastoma utilising diffusion tensor decomposition maps. The British Journal of Radiology. 2020 Apr;93(1108):20190441.<a href="https://www.birpublications.org/doi/full/10.1259/bjr.20190441" target="_blank">[Publisher's link]</a> <a href="https://scholar.googleusercontent.com/scholar.bib?q=info:iVEvVpDP6FQJ:scholar.google.com/&output=citation&scisdr=CgXdYspaEJSh0l5c9k4:AAGBfm0AAAAAYdta7k64DMMyvMmcBlsP4b0BZWnRdeEo&scisig=AAGBfm0AAAAAYdta7lAJ_YbcrLjQavq4dW5C33WfCzzq&scisf=4&ct=citation&cd=-1&hl=en&scfhb=1" target="_blank">[Bibtex]</a></p>
-            <p style="text-align:left;">9. <b>Rahmat R</b>, Harris-Birtill D. Comparison of level set models in image segmentation. IET Image Processing. 2018 Aug 28;12(12):2212-21.<a href="https://research-repository.st-andrews.ac.uk/handle/10023/15903" target="_blank">[Publisher's link]</a> <a href="https://scholar.googleusercontent.com/scholar.bib?q=info:3KTA2yOBJ4wJ:scholar.google.com/&output=citation&scisdr=CgXdYspaEJSh0l5dOQg:AAGBfm0AAAAAYdtbIQjFnf7kf2eqw_nGAlAGAc-g3k7O&scisig=AAGBfm0AAAAAYdtbIc6bK7tk3KVBiWL0SSBtDRFa-Z6q&scisf=4&ct=citation&cd=-1&hl=en&scfhb=1" target="_blank">[Bibtex]</a></p>
-            <p style="text-align:left;">10. <b>Rahmat R</b>, Nailon WH, Price A, Harris-Birtill D, McLaughlin S. New level set model in follow up radiotherapy image analysis. InAnnual Conference on Medical Image Understanding and Analysis 2017 Jul 11 (pp. 273-284). Springer, Cham.<a href="https://link.springer.com/chapter/10.1007/978-3-319-60964-5_24" target="_blank">[Publisher's link]</a> <a href="https://scholar.googleusercontent.com/scholar.bib?q=info:nWa8ey_fraMJ:scholar.google.com/&output=citation&scisdr=CgXdYspaEJSh0l5dSMg:AAGBfm0AAAAAYdtbUMh0ffZLucL2U8r-mDryAhEk1fxE&scisig=AAGBfm0AAAAAYdtbUFtPxMSTui3NuZmaaCBZpKwarc3q&scisf=4&ct=citation&cd=-1&hl=en&scfhb=1" target="_blank">[Bibtex]</a></p>
-            <p style="text-align:left;">11. <b>Rahmat R</b>. Monitoring of lung cancer patients during radiotherapy using combined texture and level set analysis of CBCT images (Doctoral dissertation, Heriot-Watt University)<a href="http://hdl.handle.net/10399/3349" target="_blank">[Publisher's link]</a> <a href="https://scholar.googleusercontent.com/scholar.bib?q=info:lv23oZ19Ro0J:scholar.google.com/&output=citation&scisdr=CgXdYspaEJSh0l5d5tI:AAGBfm0AAAAAYdtb_tL98TIQUeWKQk3ulL7F8m4S3mh6&scisig=AAGBfm0AAAAAYdtb_tJ2lXjJ4DuJ124nSxrOQwMATGTN&scisf=4&ct=citation&cd=-1&hl=en&scfhb=1" target="_blank">[Bibtex]</a></p>
-            <p style="text-align:left;">12. <b>Rahmat R</b>, Yang F, William WH, McLaughlin S. Lung Tumour Segmentation using a Combined Texture and Level Set <a href="http://staff.computing.dundee.ac.uk/rannunziata/files%5CDundee_MIA_Workshop_2015_Book_of_Abstracts.pdf
-        " target="_blank">[Publisher's link]</a></p>
-            <p style="text-align:left;">13. <b>Rahmat R</b>, Malik AS, Kamel N, Nisar H. 3D shape from focus using LULU operators and discrete pulse transform in the presence of noise. Journal of visual communication and image representation. 2013 Apr 1;24(3):303-17.<a href="https://www.sciencedirect.com/science/article/abs/pii/S1047320313000060" target="_blank">[Publisher's link]</a> <a href="https://scholar.googleusercontent.com/scholar.bib?q=info:u4FTNpQVAhEJ:scholar.google.com/&output=citation&scisdr=CgXdYspaEJSh0l5aeiw:AAGBfm0AAAAAYdtcYiyN4dyu5sdFeRHnApD55Fo_RJYv&scisig=AAGBfm0AAAAAYdtcYsYH-Mi_zK3AwavE4ks8AZrHPHKZ&scisf=4&ct=citation&cd=-1&hl=en&scfhb=1" target="_blank">[Bibtex]</a></p>
-            <p style="text-align:left;">14. <b>Rahmat R</b>, Mallik AS, Kamel N, Choi TS, Hayes MH. 3D shape from focus using LULU operators. InInternational Conference on Advanced Concepts for Intelligent Vision Systems 2012 Sep 4 (pp. 237-245). Springer, Berlin, Heidelberg.<a href="https://link.springer.com/chapter/10.1007/978-3-642-33140-4_21" target="_blank">[Publisher's link]</a> <a href="https://scholar.googleusercontent.com/scholar.bib?q=info:yTJ-fivQ-AUJ:scholar.google.com/&output=citation&scisdr=CgXdYspaEJSh0l5aj_4:AAGBfm0AAAAAYdtcl_4_JrR9Qj9p5MMZfUjl6KVTrwPM&scisig=AAGBfm0AAAAAYdtcl2qUZWNtnmVPfLujLX62CcqyY-Hb&scisf=4&ct=citation&cd=-1&hl=en&scfhb=1" target="_blank">[Bibtex]</a></p>
-            <p style="text-align:left;">15. <b>Rahmat R</b>, Malik AS, Faye I, Kamel N, Nisar H. An overview of LULU operators and discrete pulse transform for image analysis. The Imaging Science Journal. 2013 Feb 1;61(2):146-59.<a href="https://www.tandfonline.com/doi/abs/10.1179/1743131X11Y.0000000029" target="_blank">[Publisher's link]</a> <a href="https://scholar.googleusercontent.com/scholar.bib?q=info:8M1gM93Vb60J:scholar.google.com/&output=citation&scisdr=CgXdYspaEJSh0l5a1-M:AAGBfm0AAAAAYdtcz-NOMySh_eKTZi5dOSeLOiVzCzeA&scisig=AAGBfm0AAAAAYdtcz1Mzq7ZJsTRJpq0hJHh8UpsZWilw&scisf=4&ct=citation&cd=-1&hl=en&scfhb=1" target="_blank">[Bibtex]</a></p>
-            <p style="text-align:left;">16. <b>Rahmat R</b>. Shape from Focus Using Lulu Operators and Discrete Pulse Transform in the Presence of Noise. <a href="http://utpedia.utp.edu.my/3039/1/Thesis-Roushanak_Rahmat-G01224-July2009toDecember2011-MSc_in_EEE.pdf" target="_blank">[Publisher's link]</a></p>
-            <p style="text-align:left;">17. <b>Rahmat R</b>, Malik AS, Kamel N. 3-D content generation using optical passive reflective techniques. In2011 IEEE 15th International Symposium on Consumer Electronics (ISCE) 2011 Jun 14 (pp. 639-642). IEEE.  <a href="https://ieeexplore.ieee.org/abstract/document/5973909/" target="_blank">[Publisher's link]</a> <a href="https://scholar.googleusercontent.com/scholar.bib?q=info:SM2HbvDtUhoJ:scholar.google.com/&output=citation&scisdr=CgXdYspaEJSh0l5bgj0:AAGBfm0AAAAAYdtdmj0CRjVVq379d8mIe9vuGycmxN5i&scisig=AAGBfm0AAAAAYdtdmgDQPyF2cqkpp6xCgllhwwgwnz9G&scisf=4&ct=citation&cd=-1&hl=en&scfhb=1" target="_blank">[Bibtex]</a></p>
-            <p style="text-align:left;">18. <b>Rahmat R</b>, Malik AS, Kamel N. Comparison of LULU and median filter for image denoising. International Journal of Computer and Electrical Engineering. 2013 Dec 1;5(6):568.<a href="https://www.researchgate.net/profile/Aamir_Malik6/publication/271303642_Comparison_of_LULU_and_Median_Filter_for_Image_Denoising/links/58007eef08ae6fc7fc653426.pdf" target="_blank">[Publisher's link]</a> <a href="https://scholar.googleusercontent.com/scholar.bib?q=info:ozjyVfIBtv4J:scholar.google.com/&output=citation&scisdr=CgXdYspaEJSh0l5byaI:AAGBfm0AAAAAYdtd0aKVB0ILfjQahPhp3pnjvy8QezQU&scisig=AAGBfm0AAAAAYdtd0TJZ1BkC39j4wDEiQKO0bqVzwdUc&scisf=4&ct=citation&cd=-1&hl=en&scfhb=1" target="_blank">[Bibtex]</a></p>
-            <p style="text-align:left;">19. <b>Rahmat R</b>, Kamel NS, Yahya N. Principle Subspace-Based Signature Verification Technique using Reduced Sensors Data Glove. In2009 Innovative Technologies in Intelligent Systems and Industrial Applications 2009 Jul 25 (pp. 317-321). IEEE.<a href="https://ieeexplore.ieee.org/abstract/document/5224192" target="_blank">[Publisher's link]</a> <a href="https://scholar.googleusercontent.com/scholar.bib?q=info:ABxZ96AkiZIJ:scholar.google.com/&output=citation&scisdr=CgXdYspaEJSh0l5YluA:AAGBfm0AAAAAYdtejuCETLf6Aao6gpta2jEDxl_tASiq&scisig=AAGBfm0AAAAAYdtejignw4r_41x70LObDGpvfmYUTYp6&scisf=4&ct=citation&cd=-1&hl=en" target="_blank">[Bibtex]</a></p>
-            <p style="text-align:left;">20. <b>Rahmat R</b>, Kamel NS, Yahya N. Subspace-based signature verification technique using reduced-sensor data glove. In2009 IEEE Symposium on Industrial Electronics & Applications 2009 Oct 4 (Vol. 1, pp. 83-88). IEEE.<a href="https://ieeexplore.ieee.org/abstract/document/5356475" target="_blank">[Publisher's link]</a> <a href="https://scholar.googleusercontent.com/scholar.bib?q=info:2I4luByIE-8J:scholar.google.com/&output=citation&scisdr=CgXdYspaEJSh0l5YyQo:AAGBfm0AAAAAYdte0QoljKGm3y8hcLcGmhxPLbL9o8DE&scisig=AAGBfm0AAAAAYdte0QNd0G1HqiI7rlbplie6YsDoRej_&scisf=4&ct=citation&cd=-1&hl=en&scfhb=1" target="_blank">[Bibtex]</a></p>
-            <p style="text-align:left;">21. <b>Rahmat R</b>, Online Signature Verification using SVD Method.<a href="http://utpedia.utp.edu.my/8809/1/2009%20-%20Online%20Signure%20Verification%20using%20SVD%20Method.pdf" target="_blank">[Publisher's link]</a></p>
-        </div>
-    <div id="contact">
-        <h2>Get in Touch</h2>
-        <div id="contact-form">
-            <form method="POST" action="mailto:roushanakrahmat@gmail.com">
-                <input type="hidden" name="_subject" value="Contact request from personal website" />
-                <input type="email" name="_replyto" placeholder="Your email" required>
-                <textarea name="message" placeholder="Your message" required></textarea>
-                <button type="submit">Send</button>
-            </form>
-        </div>
-        </div>
-    <footer>
-        <div class="container">
-            <div class="row">
-                <div class="col-sm-5 copyright">
-                    <p>
-                        Copyright &copy; 2022 Dr Roushanak Rahmat
-                    </p>
-                </div>
-                <div class="col-sm-2 top">
-                    <span id="to-top">
-                        <i class="fa fa-chevron-up" aria-hidden="true"></i>
-                    </span>
-                </div>
-		<div class="col-sm-5 social">
-                    <ul>
-                        <li><a href="https://github.com/RoushanakRahmat" target="_blank"><i class="fa fa-github" aria-hidden="true"></i></a></li>
-                        <li><a href="https://www.linkedin.com/in/roushanakrahmat/" target="_blank"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
-                        <li><a href="https://medium.com/@roushanakrahmat" target="_blank"><i class="fa fa-medium" aria-hidden="true"></i></a></li>
-                        <li><a href="https://www.instagram.com/roushanakrahmat/" target="_blank"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
-                        <li><a href="https://twitter.com/RoushanakRahmat" target="_blank"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
-                        <li><a href="https://scholar.google.com/citations?hl=en&user=Y0uSLPIAAAAJ&view_op=list_works" target="_blank"><i class="fa fa-google-plus" aria-hidden="true"></i></a></li>
-                        <li><a href="https://www.researchgate.net/profile/Roushanak_Rahmat" target="_blank"><i class="fa fa-researchgate" aria-hidden="true"></i></a></li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </footer>
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
-    <script src="js/scripts.min.js"></script>
+  <!-- Safe, Free, Open-Source Motion & 3D Libraries (MIT / Standard CDN) -->
+  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script defer src="assets/js/data.js?v=6"></script>
+  <script defer src="assets/js/app.js?v=6"></script>
+  <script defer src="assets/js/physics-lab.js?v=6"></script>
+  <script defer src="assets/js/motion.js?v=6"></script>
+  <script type="module" src="assets/js/scene3d.js?v=6"></script>
 </body>
-
 </html>
