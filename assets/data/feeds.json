@@ -1,11 +1,18 @@
 {
-  "updatedAt": "2026-12-30T13:27:57Z",
+  "updatedAt": "2026-12-31T13:42:45Z",
   "youtube": [
+    {
+      "id": "2lTy_i_weaY",
+      "title": "LLM vs AI Agent vs Agent Harness (Same Task, 3 Results)",
+      "date": "Dec 2026",
+      "tag": "YouTube · Latest",
+      "url": "https://www.youtube.com/shorts/2lTy_i_weaY"
+    },
     {
       "id": "DdcSO1m9h3s",
       "title": "Agent Harness",
       "date": "Dec 2026",
-      "tag": "YouTube · Latest",
+      "tag": "YouTube",
       "url": "https://www.youtube.com/shorts/DdcSO1m9h3s"
     },
     {
@@ -35,37 +42,30 @@
       "date": "Dec 2026",
       "tag": "YouTube",
       "url": "https://www.youtube.com/shorts/P0h4gN8Iwjc"
-    },
-    {
-      "id": "9CRvj-AkZek",
-      "title": "Google NotebookLM Tutorial: Turn Your Documents into AI-Powered Insights",
-      "date": "Dec 2026",
-      "tag": "YouTube",
-      "url": "https://www.youtube.com/watch?v=9CRvj-AkZek"
     }
   ],
   "medium": [
     {
       "title": "Building a Better AI: How to Turn Ethics Principles into Engineered Production Systems",
-      "pub": "Google Cloud · Medium",
+      "pub": "Medium",
       "date": "Dec 2026",
       "tags": [
         "Ai Ethics",
         "Gemini",
         "Responsible Ai"
       ],
-      "url": "https://medium.com/google-cloud/building-a-better-ai-how-to-turn-ethics-principles-into-engineered-production-systems-0dbe2c7c5fc7"
+      "url": "https://medium.com/@roushanakrahmat/building-a-better-ai-how-to-turn-ethics-principles-into-engineered-production-systems-0dbe2c7c5fc7"
     },
     {
       "title": "Beyond Vibe Coding: 7 Engineering Practices with Google Antigravity and Gemini",
-      "pub": "Google Cloud · Medium",
+      "pub": "Medium",
       "date": "Dec 2026",
       "tags": [
         "Ai Assisted Coding",
         "Agentic Coding",
         "Agentic Engineering"
       ],
-      "url": "https://medium.com/google-cloud/beyond-vibe-coding-7-engineering-practices-with-google-antigravity-and-gemini-5ed55e093461"
+      "url": "https://medium.com/@roushanakrahmat/beyond-vibe-coding-7-engineering-practices-with-google-antigravity-and-gemini-5ed55e093461"
     },
     {
       "title": "Benchmarking AlloyDB ScaNN Against HNSW: A Practical Guide to Production Vector Search",
